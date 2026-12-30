@@ -1,0 +1,25 @@
+import CubicPointBound
+import PolynomialSplitProb
+
+#print axioms Track5CubicSplit.cubic_squarefree_of_discr_ne_zero
+#print axioms Track5CubicSplit.twoTorsion_scaled_squarefree_and_deg
+#print axioms Track5CubicSplit.weierstrassEquationEquivHyperelliptic
+#print axioms Track5CubicSplit.hasse_bound_weierstrass
+#print axioms Track5CubicSplit.hasse_bound_weierstrass_zmod
+#print axioms Track5CubicSplit.hasse_bound_short_weierstrass
+#print axioms Track5CubicSplit.hasse_bound_short_weierstrass_zmod
+#print axioms Track5CubicSplit.short_weierstrass_isElliptic_iff
+#print axioms Track5CubicSplit.hasse_upper_cubed_lt_pow_four
+#print axioms Track5CubicSplit.card_point_cubed_lt_p_pow_four
+#print axioms Track5CubicSplit.prime_order_cubed_lt_p_pow_four_weierstrass
+#print axioms Track5CubicSplit.prime_order_cubed_lt_p_pow_four
+
+#print axioms Track5CubicSplit.jacobsthal_sum_eq_neg_one
+#print axioms Track5CubicSplit.two_mul_card_jacobsthal_neg_one
+#print axioms Track5CubicSplit.czSplits_card_ge_p_add_three
+#print axioms Track5CubicSplit.czSplits_card_ge
+#print axioms Track5CubicSplit.czSplits_card_ge_of_splits
+#print axioms Track5CubicSplit.czSplits_card_ge_deg2_splits
+#print axioms Track5CubicSplit.czSplits_card_ge_deg4_splits
+#print axioms Track5CubicSplit.deg2_splits_iff_isSquare
+#print axioms Track5CubicSplit.cz_trial_failure_card_le

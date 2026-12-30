@@ -1,0 +1,66 @@
+import VeluHalf2.FormalGroupExistence
+import VeluHalf2.ComplexVeluScaling
+import VeluHalf2.SProdInstantiation
+
+-- FormalGroupExistence (22 decls)
+#print axioms VeluHalf2.FormalGroupExistence.formalIntegral
+#print axioms VeluHalf2.FormalGroupExistence.coeff_zero_formalIntegral
+#print axioms VeluHalf2.FormalGroupExistence.deriv_formalIntegral
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupW
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupW_eq
+#print axioms VeluHalf2.FormalGroupExistence.formalGroup_w_exists_unique
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupWt
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupXi
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupWt_spec
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupXi_spec
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupOmegaOfUnit
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupOmega_spec
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupLog
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupLogDivT
+#print axioms VeluHalf2.FormalGroupExistence.formalGroupLog_spec
+#print axioms VeluHalf2.FormalGroupExistence.weierstrassWpU
+#print axioms VeluHalf2.FormalGroupExistence.weierstrassWpU_spec
+#print axioms VeluHalf2.FormalGroupExistence.weierstrassZetaDeriv
+#print axioms VeluHalf2.FormalGroupExistence.weierstrassZetaReg
+#print axioms VeluHalf2.FormalGroupExistence.weierstrassSigmaS
+#print axioms VeluHalf2.FormalGroupExistence.weierstrassSigmaS_spec
+#print axioms VeluHalf2.FormalGroupExistence.tOverSigmaWeier
+#print axioms VeluHalf2.FormalGroupExistence.tOverSigmaWeier_spec
+
+-- ComplexVeluScaling (18 decls)
+#print axioms VeluHalf2.ComplexVeluScaling.cuspFunction_discriminant_qParam
+#print axioms VeluHalf2.ComplexVeluScaling.scaleUHP
+#print axioms VeluHalf2.ComplexVeluScaling.qParam_scaleUHP
+#print axioms VeluHalf2.ComplexVeluScaling.shortDelta_of_E4_E6
+#print axioms VeluHalf2.ComplexVeluScaling.exists_u_pow_12_eq_256
+#print axioms VeluHalf2.ComplexVeluScaling.complex_curve_scaling_256
+#print axioms VeluHalf2.ComplexVeluScaling.complex_tate_fourFactorVeluLink_uncond
+#print axioms VeluHalf2.ComplexVeluScaling.periodPairOfUHP
+#print axioms VeluHalf2.ComplexVeluScaling.periodPairOfUHP_G_eq
+#print axioms VeluHalf2.ComplexVeluScaling.periodPairOfUHP_g2
+#print axioms VeluHalf2.ComplexVeluScaling.periodPairOfUHP_g3
+#print axioms VeluHalf2.ComplexVeluScaling.shortDelta_periodPairOfUHP
+#print axioms VeluHalf2.ComplexVeluScaling.sumInvPow_four_eq
+#print axioms VeluHalf2.ComplexVeluScaling.sumInvPow_six_eq
+#print axioms VeluHalf2.ComplexVeluScaling.periodPair_G_isogeny_sum
+#print axioms VeluHalf2.ComplexVeluScaling.velu_coeff_a_prime
+#print axioms VeluHalf2.ComplexVeluScaling.velu_coeff_b_prime
+#print axioms VeluHalf2.ComplexVeluScaling.shortDelta_velu_quotient
+
+-- SProdInstantiation (16 decls)
+#print axioms VeluHalf2.SProdInstantiation.sigmaSeries
+#print axioms VeluHalf2.SProdInstantiation.sigmaSeries_low_coeffs
+#print axioms VeluHalf2.SProdInstantiation.sigmaSeriesDivX
+#print axioms VeluHalf2.SProdInstantiation.coeff_zero_sigmaSeriesDivX
+#print axioms VeluHalf2.SProdInstantiation.tOverSigmaNormSeries
+#print axioms VeluHalf2.SProdInstantiation.HActual
+#print axioms VeluHalf2.SProdInstantiation.FWeierActual
+#print axioms VeluHalf2.SProdInstantiation.FSigmaActual
+#print axioms VeluHalf2.SProdInstantiation.SActual
+#print axioms VeluHalf2.SProdInstantiation.sProdMv
+#print axioms VeluHalf2.SProdInstantiation.sProdMvWeier
+#print axioms VeluHalf2.SProdInstantiation.HActual_vanish_lt5
+#print axioms VeluHalf2.SProdInstantiation.constantCoeff_FWeierActual
+#print axioms VeluHalf2.SProdInstantiation.constantCoeff_FSigmaActual
+#print axioms VeluHalf2.SProdInstantiation.complex_sprod_mv_instantiated
+#print axioms VeluHalf2.SProdInstantiation.complex_sprod_mv_instantiated_weier

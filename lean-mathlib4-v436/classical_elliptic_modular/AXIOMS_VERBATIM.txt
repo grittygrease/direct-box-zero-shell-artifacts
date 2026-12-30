@@ -1,0 +1,136 @@
+'ClassicalEllipticModular.Y1GmQuotient.gmCoaction_uElem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotient.y1RigidToInvLaurent_invariant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotient.y1RigidToInvLaurent_invElem_mul_uZpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotient.y1InvLaurentToRigid_comp_y1RigidToInvLaurent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotient.y1RigidToInvLaurent_comp_y1InvLaurentToRigid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotient.y1Rigid_sub_retract_mem_span' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotient.y1InvEquivQuotUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1RigidToInv_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1RigidToInv_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_formallySmooth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_finitePresentation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_finiteType' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_smooth_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_flat_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_finiteType_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.kaehlerSumEquivOfLaurentSplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.kaehler_sum_equiv_of_laurent_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_kaehler_sum_equiv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_kaehler_finrank_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_kaehler_finrank_one_of_algHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_kaehler_finrank_one_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_complex_isReduced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.y1Inv_complex_isReduced_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.discInv_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.discInv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.Y1GmQuotientProps.yInv_sq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y1ConnectednessAnd11.idempotent_eq_zero_or_one_of_continuous_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Y1ConnectednessAnd11.connectedSpace_primeSpectrum_of_continuous_cover' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Y1ConnectednessAnd11.connectedSpace_y1RigidRing_complex_of_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Y1ConnectednessAnd11.Eleven.D11_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y1ConnectednessAnd11.Thirteen.D13_bezout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y1ConnectednessAnd11.katzMazurY1Curve_11_literal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y1ConnectednessAnd11.y1Literal11_complex_isReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y1ConnectednessAnd11.Thirteen.y1_13_complex_isReduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y1ConnectednessAnd11.Thirteen.katzMazurY1Curve_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.coeff_nodalX_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.coeff_nodalY_series' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.nodal_series_weierstrass_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.specialize_disc_ratio_main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.specialize_disc_ratio_complex_to_base' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.specialize_disc_ratio_main_to_Fp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.specialize_disc_ratio_to_Fp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.specialize_disc_ratio_c4_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.Ell5.shortDelta_A5_B5' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.Ell5.shortDelta_A5'_B5'' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.Ell5.ell5_disc_ratio_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.Ell5.ell5_disc_ratio_specialize' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.TateNodalFormalSeries.Ell5.ell5_c4_specialize_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1QuotientBridges.y1Inv_specialize_disc_ratio_main' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1QuotientBridges.y1Inv_specialize_disc_ratio_to_Fp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1QuotientBridges.y1Inv_specialize_disc_ratio_c4_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1QuotientBridges.connectedSpace_y1Inv_complex_of_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1QuotientBridges.ell11_specialize_disc_ratio_to_Fp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ClassicalEllipticModular.Y1QuotientBridges.ell13_specialize_disc_ratio_to_Fp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

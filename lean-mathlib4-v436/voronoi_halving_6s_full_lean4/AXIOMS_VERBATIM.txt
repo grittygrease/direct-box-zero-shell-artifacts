@@ -1,0 +1,69 @@
+'VoronoiHalving6sFullLean4.heapSiftUp_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapSiftDown_levels_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapExtractMin_levels_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapDecreaseKey_levels_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.step1PriorityQueueHeapOps_le' depends on axioms: [propext]
+'VoronoiHalving6sFullLean4.step1_transitions_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.step2_anchor_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.step3_step4_pruned_pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.step3_mod2_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.step4_mod4_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.combinedHeapKey_eq_combinedIntKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.combinedHeapKey_lt_iff_qZ_Hrat_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.combinedHeapKey_le_iff_qZ_Hrat_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.workingMemory_retains_LG_nominal' depends on axioms: [propext, Quot.sound]
+'VoronoiHalving6sFullLean4.workingMemory_total_retains_LG_nominal' depends on axioms: [propext, Quot.sound]
+'VoronoiHalving6sFullLean4.mvTotalBitOps_model_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.mvTotalBitOps_schoolbook_le_four_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.mvTotalBitOps_dominated_by_six_pow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.full_batched_mod2_mod4_bit_complexity_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.full_batched_mod2_mod4_bit_complexity_schoolbook' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.full_batched_mod2_mod4_bit_complexity_quasilinear' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.full_batched_mod2_mod4_working_memory_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.full_batched_mod2_mod4_total_working_memory_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.condG_scale_invariance_memory_retains_LG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.condG_scale_invariance_total_memory_retains_LG' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.old_dijkstra_proxy_le_new_budget_schoolbook' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.relaxBitOpsPoly_le_unitBudget_schoolbook' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'VoronoiHalving6sFullLean4.DG_le_two_pow_LG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.log2_DG_le_LG' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.actualGWidth_le_LG_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.dijkstra_total_bit_ops_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.dijkstra_working_table_bit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapSiftUp_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapSiftDown_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapExtractMinAt_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapInsert_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapDecreaseKey_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.rootInsertState_simulates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.relaxTransition_sim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.heapExtractMinAt_simulates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.relaxList_sim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.dijkstraStepHeap_sim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.simTrace_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.reachable_simTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VoronoiHalving6sFullLean4.dijkstra_trace_simulation_and_cumulative_cost' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

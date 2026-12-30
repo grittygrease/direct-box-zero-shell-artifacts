@@ -1,0 +1,19 @@
+import VeluDiscRatio
+
+#print axioms Map.velu_sum
+#print axioms Map.velu_trace
+#print axioms Map.velu_add
+#print axioms Map.velu_equation
+#print axioms ConstantTermVeluPort.cubicPoly_separable_of_smooth
+#print axioms ConstantTermVeluPort.veluXMap_equivariant
+#print axioms ConstantTermVeluPort.kernel_roots_stable_under_galois
+#print axioms ConstantTermVeluPort.veluCurve_short
+#print axioms ConstantTermVeluPort.veluX_eq_veluXMap
+#print axioms ConstantTermVeluPort.veluY_eq_mul_deriv
+#print axioms ConstantTermVeluPort.veluY_eq_veluYMap
+#print axioms ConstantTermVeluPort.velu_short_poly_eq
+#print axioms ConstantTermVeluPort.velu_short_two_torsion_root
+#print axioms ConstantTermVeluPort.velu_short_NX_sub_eq_prod
+#print axioms ConstantTermVeluPort.velu_short_hr'_fac_and_smooth
+#print axioms ConstantTermVeluPort.odd_velu_disc_ratio_isSquare_of_subgroup
+#print axioms ConstantTermVeluPort.odd_prime_velu_fourFactorLink_zmod

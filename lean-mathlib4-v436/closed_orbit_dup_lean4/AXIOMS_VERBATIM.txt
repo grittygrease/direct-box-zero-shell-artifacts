@@ -1,0 +1,111 @@
+info: ClosedOrbitDupLean4/UHomotopy.lean:102:0: 'ClosedOrbitDupLean4.UHomotopy.reUFloor_mul_cMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/UHomotopy.lean:103:0: 'ClosedOrbitDupLean4.UHomotopy.four_mul_reUFloor_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/UHomotopy.lean:104:0: 'ClosedOrbitDupLean4.UHomotopy.reU_effective_min_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/UHomotopy.lean:105:0: 'ClosedOrbitDupLean4.UHomotopy.norm_exp_u_homotopy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/UHomotopy.lean:106:0: 'ClosedOrbitDupLean4.UHomotopy.logb_two_ratio_lt_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/UHomotopy.lean:107:0: 'ClosedOrbitDupLean4.UHomotopy.jmin_shift_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/UHomotopy.lean:108:0: 'ClosedOrbitDupLean4.UHomotopy.ceil_jmin_shift_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/UHomotopy.lean:109:0: 'ClosedOrbitDupLean4.UHomotopy.level_plus_two_restores_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonDiagY.lean:280:0: 'ClosedOrbitDupLean4.NonDiagY.shearY_min_sq_norm_ge_cMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonDiagY.lean:281:0: 'ClosedOrbitDupLean4.NonDiagY.shearY_eq_transpose_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonDiagY.lean:282:0: 'ClosedOrbitDupLean4.NonDiagY.raw_coordinate_degree_blows_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonDiagY.lean:283:0: 'ClosedOrbitDupLean4.NonDiagY.shearY_dual_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonDiagY.lean:284:0: 'ClosedOrbitDupLean4.NonDiagY.unreduced_dual_norm_eq_diagMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonDiagY.lean:285:0: 'ClosedOrbitDupLean4.NonDiagY.reduced_dual_norm_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonDiagY.lean:286:0: 'ClosedOrbitDupLean4.NonDiagY.packing_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonDiagY.lean:287:0: 'ClosedOrbitDupLean4.NonDiagY.shell_card_bound_cMin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:356:0: 'ClosedOrbitDupLean4.ShiftSymmetry.theta1D_palindromic_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:357:0: 'ClosedOrbitDupLean4.ShiftSymmetry.theta1D_palindromic_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:358:0: 'ClosedOrbitDupLean4.ShiftSymmetry.theta1D_conj_X_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:359:0: 'ClosedOrbitDupLean4.ShiftSymmetry.theta1D_norm_symm_X_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:360:0: 'ClosedOrbitDupLean4.ShiftSymmetry.counterexample_nonzero_a0_breaks_norm_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:361:0: 'ClosedOrbitDupLean4.ShiftSymmetry.counterexample_nonzero_b0_breaks_norm_symm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:362:0: 'ClosedOrbitDupLean4.ShiftSymmetry.closed_orbit_nonzero_sum_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:363:0: 'ClosedOrbitDupLean4.ShiftSymmetry.closed_orbit_reduce_pm' depends on axioms: [propext, Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:364:0: 'ClosedOrbitDupLean4.ShiftSymmetry.triangle_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:365:0: 'ClosedOrbitDupLean4.ShiftSymmetry.nonpalindromic_three_good_points' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:366:0: 'ClosedOrbitDupLean4.ShiftSymmetry.dft_sum_of_laurent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:367:0: 'ClosedOrbitDupLean4.ShiftSymmetry.exists_norm_ge_one_of_laurent_c0_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/ShiftSymmetry.lean:368:0: 'ClosedOrbitDupLean4.ShiftSymmetry.laurent_vanishes_all_nontrivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/NonPalindromicBounds.lean:1449:0: 'ClosedOrbitDupLean4.exists_good_point_avoiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonPalindromicBounds.lean:1450:0: 'ClosedOrbitDupLean4.exists_nonzero_norm_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonPalindromicBounds.lean:1451:0: 'ClosedOrbitDupLean4.exists_t_nonzero_norm_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonPalindromicBounds.lean:1452:0: 'ClosedOrbitDupLean4.exists_three_nonzero_norm_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonPalindromicBounds.lean:1453:0: 'ClosedOrbitDupLean4.exists_three_nonzero_norm_ge_one_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/NonPalindromicBounds.lean:1454:0: 'ClosedOrbitDupLean4.counterexample_punctured_vanishes_at_2d_plus_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/NonPalindromicBounds.lean:1455:0: 'ClosedOrbitDupLean4.counterexample_third_largest_zero_at_2d_plus_3' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/NonPalindromicBounds.lean:1456:0: 'ClosedOrbitDupLean4.counterexample_d1_q6_norm_le_one_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ModQShellInjection.lean:2340:0: 'ClosedOrbitDupLean4.poly_not_dvd_X_sub_one_pow_of_card_support' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/ModQShellInjection.lean:2341:0: 'ClosedOrbitDupLean4.voronoi_parity_shell_mod2_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ModQShellInjection.lean:2342:0: 'ClosedOrbitDupLean4.voronoi_parity_shell_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ModQShellInjection.lean:2343:0: 'ClosedOrbitDupLean4.voronoi_parity_diff_mem_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ModQShellInjection.lean:2344:0: 'ClosedOrbitDupLean4.odd_prime_not_dvd_L2_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/ModQShellInjection.lean:2345:0: 'ClosedOrbitDupLean4.chebotarev_sparse_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1316:0: 'ClosedOrbitDupLean4.chebotarev_sparse_nonvanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1317:0: 'ClosedOrbitDupLean4.tie_free_SPD_cyclic_subgroup_ge_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1318:0: 'ClosedOrbitDupLean4.binary_box_explicit_cyclic_subgroup_ge_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1319:0: 'ClosedOrbitDupLean4.voronoi_parity_shell_mod2_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1320:0: 'ClosedOrbitDupLean4.voronoi_parity_diff_mem_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1321:0: 'ClosedOrbitDupLean4.odd_prime_not_dvd_L2_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1322:0: 'ClosedOrbitDupLean4.Yv_parityMin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1323:0: 'ClosedOrbitDupLean4.universal_subgroup_card_ge_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1324:0: 'ClosedOrbitDupLean4.refute_H2_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SubgroupLowerBounds.lean:1325:0: 'ClosedOrbitDupLean4.refute_H2_plus_diag_Cq_blockHKZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1884:0: 'ClosedOrbitDupLean4.one_posDef' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1885:0: 'ClosedOrbitDupLean4.card_L2MinNonzero_eq_two_mul_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1886:0: 'ClosedOrbitDupLean4.card_D_L2_pairs_eq_signed_div_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1887:0: 'ClosedOrbitDupLean4.card_L2MinNonzero_of_tieFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1888:0: 'ClosedOrbitDupLean4.card_D_L2_pairs_of_tieFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1889:0: 'ClosedOrbitDupLean4.tieFree_card_lt_bertrand_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1890:0: 'ClosedOrbitDupLean4.exists_bertrand_prime_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1891:0: 'ClosedOrbitDupLean4.L2MinNonzero_one_eq_cubeShell3_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1892:0: 'ClosedOrbitDupLean4.card_L2MinNonzero_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1893:0: 'ClosedOrbitDupLean4.card_D_L2_signed_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1894:0: 'ClosedOrbitDupLean4.parityDiff_eq_cubeShell3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1895:0: 'ClosedOrbitDupLean4.card_parityDiff_erase_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1896:0: 'ClosedOrbitDupLean4.card_D_L2_pairs_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1897:0: 'ClosedOrbitDupLean4.three_pow_gt_eight_two_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1898:0: 'ClosedOrbitDupLean4.prime_lt_half_three_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1899:0: 'ClosedOrbitDupLean4.refute_card_lt_prime_I_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1900:0: 'ClosedOrbitDupLean4.bertrand_prime_37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1901:0: 'ClosedOrbitDupLean4.bertrand_prime_67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1902:0: 'ClosedOrbitDupLean4.refute_s4_p37' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1903:0: 'ClosedOrbitDupLean4.refute_s5_p67' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1904:0: 'ClosedOrbitDupLean4.odd_dft_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1905:0: 'ClosedOrbitDupLean4.odd_dft_exact_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1906:0: 'ClosedOrbitDupLean4.odd_dft_mod_q_reconstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1907:0: 'ClosedOrbitDupLean4.odd_dft_end_to_end_mod_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1908:0: 'ClosedOrbitDupLean4.oddDft_recovery_mod_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1909:0: 'ClosedOrbitDupLean4.signedDiff_eq_of_oddDft_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1910:0: 'ClosedOrbitDupLean4.oddDft_recovery_subset_lt_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1911:0: 'ClosedOrbitDupLean4.oddDft_separates_antipodal_subsets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1912:0: 'ClosedOrbitDupLean4.oddDft_nonzero_of_antipodalDisjoint_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1913:0: 'ClosedOrbitDupLean4.binary_box_image_card_lt_p' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1914:0: 'ClosedOrbitDupLean4.binDot_add_abs_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1915:0: 'ClosedOrbitDupLean4.bertrand_binary_box_antipodalDisjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1916:0: 'ClosedOrbitDupLean4.bertrand_binary_box_oddDft_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1917:0: 'ClosedOrbitDupLean4.D_L2_pairs_isL2Min' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1918:0: 'ClosedOrbitDupLean4.tieFree_cyclic_subgroup_of_bertrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ClosedOrbitDupLean4/SpdL2Differences.lean:1919:0: 'ClosedOrbitDupLean4.spd_l2_bertrand_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]

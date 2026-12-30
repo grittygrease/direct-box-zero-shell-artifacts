@@ -1,0 +1,21 @@
+name = "bklnw_ant_prime_bridge"
+defaultTargets = ["BklnwPrimeSum", "BklnwAntPrimeBridge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[require]]
+name = "ant_prime_weil"
+path = "../ant_prime_weil"
+
+[[require]]
+name = "db_sp2s_ant_bridge"
+path = "../db_sp2s_ant_bridge"
+
+[[lean_lib]]
+name = "BklnwPrimeSum"
+
+[[lean_lib]]
+name = "BklnwAntPrimeBridge"

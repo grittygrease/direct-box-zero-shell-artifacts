@@ -1,0 +1,31 @@
+'ConformalStripQuadrature.Glue.integral_sq_sin_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.ellipK_tanh_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.ellipK_tanh_scaled_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.ellipK_tanh_scaled_le_of_one_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConformalStripQuadrature.Glue.ellipK_tanh_scaled_le_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.pi_mul_ellipK'_div_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.pi_mul_ellipK'_div_scaled_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.pi_mul_ellipK'_div_gt_of_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConformalStripQuadrature.Glue.conformal_bernstein_ratio_bounds_gap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConformalStripQuadrature.Glue.jacobiSnStripHyp_of_pos_lt_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ConformalStripQuadrature.Glue.jacobiSnStripHyp_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.M_jacobiSn_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.M_jacobiSn_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.jacobiSn_bound_on_half_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.jacobiSnMul_differentiableOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.jacobiSnMul_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.jacobiSnGLHyp_of_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.exists_jacobiSnGLHyp_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.gl_err_of_Mt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.gl_err_of_Mt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.gl_err_of_Mt_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.gl_err_of_Mt_jacobiSn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConformalStripQuadrature.Glue.gl_err_of_Mt_jacobiSn_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+name = "odd_dft_and_delsarte_lean4"
+defaultTargets = ["OddDftAndDelsarteLean4"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "OddDftAndDelsarteLean4"

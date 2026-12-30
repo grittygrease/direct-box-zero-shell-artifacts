@@ -1,0 +1,12 @@
+Direct-Box Zero-Shell Verification Artifacts
+Copyright (c) 2026 Nick Sullivan (grittygrease)
+
+Licensed under either of:
+  * Apache License, Version 2.0 (LICENSE-APACHE or http://www.apache.org/licenses/LICENSE-2.0)
+  * MIT License (LICENSE-MIT or http://opensource.org/licenses/MIT)
+at your option.
+
+Third-party attribution:
+  * Modules under lean-mathlib4-v436/gln_imports/ and lean-mathlib4-v436/velu_disc_ratio/AbelianVarieties/
+    adapt Lean 4 developments from https://github.com/constantterm/gln under the Apache License, Version 2.0
+    (see LICENSE and PROVENANCE.md in lean-mathlib4-v436/gln_imports/ and lean-mathlib4-v436/velu_disc_ratio/).
